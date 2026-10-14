@@ -1,10 +1,10 @@
-# MOEA/D-SAWA — supplementary figures
+# MOEA/D-SAWA
 
 Supplementary material for the paper *MOEA/D-SAWA: Surrogate-Assisted Weight
 Adaptation*, submitted to EMO 2027. Anonymized for double-blind review.
 
-The paper reports results on 45 problems but only has room to show a few.
-This repository contains the same figures for **all** of them.
+The paper reports results on 45 problems but can only show a few.
+This repository contains the same figures for all of them.
 
 ## Contents
 
@@ -43,6 +43,3 @@ and MOEA/D-AWA.
 - The true Pareto front, where known, is drawn in grey behind the points.
 - Tick marks and axis names appear once per row, on the leftmost panel; all
   panels in that row use the same scale.
-
-The PDFs are tall. Download them rather than reading them in the GitHub
-preview.
