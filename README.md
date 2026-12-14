@@ -1,7 +1,11 @@
 # MOEA/D-SAWA
 
-Supplementary material for the paper *MOEA/D-SAWA: Surrogate-Assisted Weight
-Adaptation*, submitted to EMO 2027. Anonymized for double-blind review.
+Supplementary material for:
+
+> S. García Mayayo, E. Raponi, H. Wang.
+> *MOEA/D-SAWA: Surrogate-Assisted Weight Adaptation.*
+> Evolutionary Multi-Criterion Optimization (EMO 2027),
+> Lecture Notes in Computer Science, Springer, 2027.
 
 The paper reports results on 45 problems but can only show a few.
 This repository contains the same figures for all of them.
